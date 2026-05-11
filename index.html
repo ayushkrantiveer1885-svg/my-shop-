@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Fresh Mart</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Fresh Mart 🛒</h1>
+
+    <div class="search-box">
+        <input 
+        type="text" 
+        id="searchInput" 
+        placeholder="Search products..." 
+        onkeyup="searchProducts()">
+    </div>
+</header>
+
+<div class="container">
+
+    <h2 class="category-title">Fresh Products</h2>
+
+    <div class="products" id="productContainer"></div>
+
+</div>
+
+<button class="bill-btn" onclick="openBill()">
+    View Bill
+</button>
+
+<!-- BILL PAGE -->
+<div class="bill-page" id="billPage">
+
+    <h2>Your Bill</h2>
+
+    <div id="billItems"></div>
+
+    <div class="total" id="grandTotal">
+        Grand Total: ₹0
+    </div>
+
+    <button class="close-btn" onclick="closeBill()">
+        Close
+    </button>
+
+</div>
+
+<!-- NOTIFICATION -->
+<div class="notification" id="notification">
+    Product Added To Cart ✅
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
